@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Basic Website - TypeScript</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <strong>My Website</strong>
+        <ul>
+          <li>Home</li>
+          <li>About</li>
+          <li>Contact</li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1>Welcome to your TypeScript website</h1>
+      <p>
+        This version uses TypeScript for behavior and keeps HTML, CSS, and script in separate files.
+      </p>
+      <button id="helloBtn" type="button">Click me</button>
+      <div id="message" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; <span id="year"></span> My Website. All rights reserved.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

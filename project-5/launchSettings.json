@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "AngularApp": {
+      "commandName": "Executable",
+      "executablePath": "npm",
+      "commandLineArgs": "start -- --host 127.0.0.1 --port 4201",
+      "workingDirectory": ".",
+      "launchBrowser": true,
+      "applicationUrl": "http://127.0.0.1:4201"
+    }
+  }
+}
